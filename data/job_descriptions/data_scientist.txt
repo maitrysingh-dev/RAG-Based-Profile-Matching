@@ -1,0 +1,12 @@
+Data Scientist
+
+Requirements:
+- 2+ years of experience with Python and Statistics
+- Experience with Pandas, scikit-learn
+- Strong SQL skills
+- Experience with A/B Testing a plus
+
+Responsibilities:
+- Analyze large datasets to generate business insights
+- Build predictive models
+- Present findings to stakeholders

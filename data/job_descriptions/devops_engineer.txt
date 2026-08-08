@@ -1,0 +1,12 @@
+DevOps Engineer
+
+Requirements:
+- 3+ years of experience with AWS and Terraform
+- Strong Kubernetes and Docker experience
+- Experience building CI/CD pipelines
+- Python scripting experience
+
+Responsibilities:
+- Manage cloud infrastructure
+- Automate deployment pipelines
+- Improve system reliability and observability

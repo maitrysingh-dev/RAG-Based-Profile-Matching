@@ -1,0 +1,12 @@
+Backend Software Engineer
+
+Requirements:
+- 3+ years of experience in Python or Java
+- Experience with REST APIs and SQL
+- Familiarity with Docker and Kubernetes
+- AWS experience preferred
+
+Responsibilities:
+- Build and maintain backend services
+- Write clean, tested, maintainable code
+- Participate in on-call rotation

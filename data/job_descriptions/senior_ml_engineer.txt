@@ -1,0 +1,15 @@
+Senior Machine Learning Engineer
+
+We are looking for a Senior ML Engineer to join our AI platform team.
+
+Requirements:
+- 5+ years of experience in Python
+- Strong experience with Machine Learning, PyTorch, and Deep Learning
+- Experience deploying models with MLOps and Docker
+- Familiarity with AWS
+- Experience with NLP is a plus
+
+Responsibilities:
+- Design and deploy production ML models
+- Collaborate with data science and product teams
+- Own the ML infrastructure roadmap
